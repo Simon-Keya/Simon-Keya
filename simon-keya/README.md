@@ -1,17 +1,52 @@
-# Simon Keya — Personal Portfolio
+# Simon Keya — Software Engineering Portfolio
 
-A personal software engineering portfolio built with Next.js App Router, React and TypeScript.
+This is the source code for my current personal portfolio: [simon-keya.vercel.app](https://simon-keya.vercel.app/).
+
+The portfolio presents selected software engineering work, technical interests and project case studies. Its direction is **Editorial Engineering with elements of Modern Technology**, using a balanced black, white and deep-blue visual identity.
+
+## Positioning
+
+**Software Engineer | Building Scalable Digital Products**
+
+I focus on full-stack product engineering, backend systems, SaaS architecture, data integrity and AI-enabled applications. My project work spans Go, TypeScript, JavaScript and Python, with web, API and mobile-connected product experience.
+
+## Technology
+
+- **Frontend:** Next.js App Router, React, TypeScript, Tailwind CSS
+- **Backend:** Go, NestJS, Python, Django, FastAPI
+- **Data:** PostgreSQL, Prisma, SQL
+- **Mobile:** React Native / Expo
+- **AI integrations:** OpenAI and Gemini APIs, model-powered application workflows
+- **Engineering:** Docker, GitHub Actions, API design, testing and CI/CD
+
+The technology list describes tools used across my work; it does not imply that every listed capability is equally mature or production-certified.
+
+## Featured project themes
+
+The portfolio prioritises case studies that demonstrate meaningful engineering decisions rather than simply listing every repository:
+
+- Multi-tenant business software and SaaS architecture
+- Learning and education platforms
+- Restaurant operations, inventory and POS workflows
+- Python/Django backend and data-oriented work
+- Corporate and client-facing digital products
+
+Project case studies should clearly state the implemented scope, my contribution, the technologies used and any outstanding validation. Do not invent customer counts, performance metrics, testimonials, integrations or deployment claims.
 
 ## Local development
+
+Requirements: Node.js and npm.
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open http://localhost:3000.
+Open [http://localhost:3000](http://localhost:3000).
 
-## Production checks
+## Verification
+
+Run the checks supported by the package scripts:
 
 ```bash
 npm run build
@@ -19,32 +54,25 @@ npm run lint
 npx tsc --noEmit
 ```
 
-## Structure
+A successful command should be recorded against the exact commit and environment where it was executed. Do not describe a syntax-only transpilation as a full TypeScript typecheck.
 
-- `app/page.tsx` — homepage and selected project experience.
-- `app/projects/[slug]/page.tsx` — project case-study pages generated from the curated case-study content.
-- `app/globals.css` — portfolio design system and responsive styles.
-- `app/layout.tsx` — root layout and metadata.
-- `public/` — existing project imagery, brand assets and résumé.
-- `PORTFOLIO_BUILD_PROMPT.md` — the high-level product/design/engineering brief used to guide this rebuild.
+## Project structure
 
-## Content integrity
+- `app/page.tsx` — homepage and selected project experience
+- `app/projects/[slug]/page.tsx` — project case-study pages
+- `app/globals.css` — global styles and design system
+- `app/layout.tsx` — root layout and metadata
+- `public/` — imagery, brand assets and résumé
+- `docs/` — supporting portfolio documentation
 
-Project descriptions distinguish implementation from ongoing migration work and explicitly identify important scope limitations. Do not add performance figures, customer counts, satisfaction claims, deployment claims or project outcomes unless they can be verified. The RestFlow Go migration is not presented as complete. The Accommodation Guru is not described as a booking engine. The InariKicchin public website is kept separate from its operations system.
+## Content and accuracy
 
-## Brand direction
+- Distinguish completed implementation from work in progress.
+- Describe RestFlow's Go migration as staged work; do not imply the migration or release is complete.
+- Do not describe Accommodation Guru as a booking engine.
+- Keep the Inari Kicchin website's view-only menu scope separate from restaurant operations software.
+- Treat payment-provider, deployment and production-readiness claims as verified only when supported by execution evidence.
 
-Editorial engineering with a restrained black, white and deep-blue identity. Client projects retain their own brand identities.
+## Contact
 
-## Verification notes
-
-The source has been syntax-transpiled across all 18 TypeScript/TSX files, and local relative imports plus required resume/project assets have been checked. A full `tsc --noEmit`, ESLint run and Next.js production build still need to be executed in an environment where npm dependencies can be installed. In the preparation environment, `npm ci` could not complete because `registry.npmjs.org` could not be resolved; the resulting partial `node_modules` directory is not a valid install and must not be used as a test result.
-
-Run the full verification sequence after installing dependencies:
-
-```bash
-npm ci
-npx tsc --noEmit
-npm run lint
-npm run build
-```
+Visit [simon-keya.vercel.app](https://simon-keya.vercel.app/) for the latest portfolio and contact information.
